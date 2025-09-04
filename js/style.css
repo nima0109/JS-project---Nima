@@ -1,0 +1,500 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #ffffff;
+  padding: 15px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.menu-toggle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  margin: 0 20px;
+  background: #f4f4f4;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  background: transparent;
+  outline: none;
+}
+
+.search-bar .search-btn {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.icon-item span {
+  font-size: 14px;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+/* ========================== */
+/* Login modal styling        */
+/* ========================== */
+
+.login-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: royalblue;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: darkblue;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  z-index: 1500;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  width: 90%;
+  max-width: 400px;
+  display: none;
+  z-index: 2000;
+  transition: all 0.3s ease;
+}
+
+.modal.show {
+  display: block;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.field {
+  margin: 15px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.field input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.actions {
+  text-align: right;
+}
+
+.login-submit {
+  background: royalblue;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.login-submit:hover {
+  background: darkblue;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px; /* justér højden efter behov */
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #2d4e89; /* Jysk blå nuance */
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #5a82b8;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2d4e89;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #1a3357;
+}
+
+.image-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 0px 0; /* tidligere 40px */
+}
+
+.image-row {
+  margin-top: 0; /* ingen afstand til hero */
+  margin-bottom: 0px; /* lidt luft under */
+}
+
+.image-row img {
+  width: 30%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #003f87; /* JYSK blå */
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.promotions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 40px auto;
+  max-width: 1200px;
+  flex-wrap: wrap;
+}
+
+.promo-card {
+  flex: 1 1 22%;
+  background: #fff;
+  text-align: center;
+}
+
+.promo-card h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #6d6b67; /* lidt brun-grå som på JYSK */
+  margin-bottom: 10px;
+}
+
+.promo-card h3 span {
+  display: block;
+  font-size: 16px;
+}
+
+.promo-card img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.promo-card p a {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  text-decoration: none;
+}
+
+.promo-card p a:hover {
+  text-decoration: underline;
+}
+
+.product-wrapper {
+  position: relative;
+}
+
+.product-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 20px 40px;
+}
+
+.product-container::-webkit-scrollbar {
+  display: none;
+}
+
+.product-card {
+  position: relative; /* <-- tilføjet så vi kan placere hjertet */
+  flex: 0 0 calc(25% - 20px); /* 4 synlige ad gangen */
+  min-width: 250px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;            /* fylder hele kortets bredde */
+  max-height: 150px;      /* gør dem mindre i højden */
+  object-fit: contain;    /* bevarer proportioner uden at strække */
+  display: block;
+  margin: 0 auto 10px;    /* centrerer billedet og giver luft under */
+}
+
+/* ===== Hjerte-knap på produkter ===== */
+.favorite-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #aaa; /* gråt hjerte som standard */
+  transition: color 0.3s ease;
+}
+
+.favorite-btn.active {
+  color: red; /* rødt når det er valgt */
+}
+
+.product-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #003f87;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.product-desc {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.product-discount {
+  font-size: 14px;
+  font-weight: bold;
+  color: red;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.product-price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+}
+
+/* Pile */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.9);
+  border: none;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: background 0.3s;
+  z-index: 2;
+}
+
+.arrow:hover {
+  background: #003f87;
+  color: #fff;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+/* Kategori sektion */
+.categories {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.categories .section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #002f6c; /* JYSK blå */
+  font-weight: bold;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 kolonner på desktop */
+  gap: 25px;
+}
+
+.category-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.category-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.category-card h3 {
+  margin: 15px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}

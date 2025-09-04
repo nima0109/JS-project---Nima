@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>
+  document.write(`
+    <div style="text-align:center; margin-top:20px;">
+      <h2 style="color:#003366; font-family:Arial, sans-serif; font-weight:bold;">
+        Velkommen til JYSK!
+      </h2>
+    </div>
+  `);
+</script>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="Billeder/Jysk.png" alt="JYSK Logo">
+      </div>
+
+      <div class="menu-toggle"> 
+        <span class="icon">☰</span> 
+        <span class="text">Menu</span> 
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Søg efter vare, kategori, mærke">
+        <button class="search-btn">🔍</button>
+      </div>
+
+      <div class="icons">
+        <div class="icon-item">♡ <span>Favoritter</span></div>
+        <div class="icon-item">👤 <span>Log ind</span></div>
+        <div class="icon-item">🛒 <span>Din kurv</span></div>
+      </div>
+    </nav>
+  </header>
+
+  <header class="hero">
+    <div class="hero-text">
+      <h2>Superdage</h2>
+      <h1>SPAR OP TIL 60%</h1>
+      <p>Fredag 29.8. - torsdag 4.9.2025</p>
+      <a href="#" class="hero-btn">Se tilbud</a>
+    </div>
+  </header>
+
+  <!-- Læg billederne UDENFOR hero -->
+  <section class="image-row">
+    <img src="Billeder/Skærmbillede 2025-09-02 103958.png" alt="Tilbud 1">
+    <img src="Billeder/Skærmbillede 2025-09-02 104307.png" alt="Tilbud 2">
+    <img src="Billeder/Skærmbillede 2025-09-02 104405.png" alt="Tilbud 3">
+  </section>
+
+  <!-- Promotions sektion -->
+  <section class="promotions">
+    <div class="promo-card">
+      <h3>Inspiration og gode tilbud<br><span>SPAR OP TIL 60%</span></h3>
+      <img src="Billeder/stue1.png" alt="Tilbud">
+      <p><a href="#">Se tilbuddene her</a></p>
+    </div>
+
+    <div class="promo-card">
+      <h3>Bliv inspireret af vores<br><span>nyheder til hjemmet</span></h3>
+      <img src="Billeder/Spisestue.png" alt="Nyheder">
+      <p><a href="#">Se alle nyhederne</a></p>
+    </div>
+
+    <div class="promo-card">
+      <h3>B2B<br><span>Et godt tilbud til din virksomhed</span></h3>
+      <img src="Billeder/Stue 2.png" alt="B2B">
+      <p><a href="#">Læs mere om B2B</a></p>
+    </div>
+
+    <div class="promo-card">
+      <h3>Spin og vind<br><span>et gavekort</span></h3>
+      <img src="Billeder/Spin.png" alt="Spin og vind">
+      <p><a href="#">Spil med nu</a></p>
+    </div>
+  </section>
+
+  <!-- Produkter -->
+  <section class="product-row">
+    <h2 class="section-title">Udvalgte tilbud</h2>
+    <div class="product-wrapper">
+      <button class="arrow left" id="prevBtn">‹</button>
+      <div class="product-container" id="productContainer">
+
+        <!-- Produkt 1 -->
+        <div class="product-card">
+          <button class="favorite-btn">♡</button>
+          <img src="Billeder/Karlstad.png" alt="Karlstad">
+          <h3 class="product-title">KARLSTAD</h3>
+          <p class="product-desc">Badehåndklæde KARLSTAD 70x140 brun KRONBORG</p>
+          <p class="product-price">3 for 260,-</p>
+        </div>
+
+        <!-- Produkt 2 -->
+        <div class="product-card">
+          <button class="favorite-btn">♡</button>
+          <img src="Billeder/lyngvig.png" alt="Lyngvig">
+          <h3 class="product-title">LYNGVIG</h3>
+          <p class="product-desc">Skænk LYNGVIG 160 cm 2 jalousilåger eg natur</p>
+          <p class="product-discount">-39%</p>
+          <p class="product-price">2150,- /stk.</p>
+        </div>
+
+        <!-- Produkt 3 -->
+        <div class="product-card">
+          <button class="favorite-btn">♡</button>
+          <img src="Billeder/Dana.png" alt="Dana">
+          <h3 class="product-title">DANA</h3>
+          <p class="product-desc">Sengetøj DANA 140x200 hvid</p>
+          <p class="product-price">2 for 349,-</p>
+        </div>
+
+        <!-- Produkt 4 -->
+        <div class="product-card">
+          <button class="favorite-btn">♡</button>
+          <img src="Billeder/lydum.png" alt="Lydum">
+          <h3 class="product-title">LYDUM</h3>
+          <p class="product-desc">Piedestal LYDUM Ø30 krom</p>
+          <p class="product-discount">-27%</p>
+          <p class="product-price">550,- /stk.</p>
+        </div>
+
+        <!-- Produkt 5 -->
+        <div class="product-card">
+          <button class="favorite-btn">♡</button>
+          <img src="Billeder/sokna.png" alt="Sokna">
+          <h3 class="product-title">SOKNA GC35</h3>
+          <p class="product-desc">Kontinentalseng 180x200cm SOKNA GC35 grå</p>
+          <p class="product-discount">-40%</p>
+          <p class="product-price">9000,- /stk.</p>
+        </div>
+
+        <!-- Produkt 6 -->
+        <div class="product-card">
+          <button class="favorite-btn">♡</button>
+          <img src="Billeder/sofia.png" alt="Sofia">
+          <h3 class="product-title">SOFIA</h3>
+          <p class="product-desc">Sengetøj SOFIA satin 140x200 grå</p>
+          <p class="product-price">2 for 469,-</p>
+        </div>
+
+      </div>
+      <button class="arrow right" id="nextBtn">›</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('active');
+    }
+  </script>
+  <!-- Kategori sektion -->
+<section class="categories">
+  <h2 class="section-title">Shop efter kategori</h2>
+  <div class="category-grid">
+    
+    <div class="category-card">
+      <img src="Billeder/seng.png" alt="Soveværelse">
+      <h3>Soveværelse</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="Billeder/Badværelse .png" alt="Badeværelse">
+      <h3>Badeværelse</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="Billeder/Kontor .png" alt="Kontor">
+      <h3>Kontor</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="Billeder/Stue 3.png" alt="Stue">
+      <h3>Stue</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="Billeder/spisestue.png" alt="Spisestue">
+      <h3>Spisestue</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="Billeder/værelse.png" alt="Opbevaring">
+      <h3>Opbevaring</h3>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
